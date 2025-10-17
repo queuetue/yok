@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Build artifacts
+dist/
+build/
+out/
+es/
+lib/
+*.js # Exclude compiled JavaScript files
+*.map # Exclude source maps
+*.d.ts # Exclude TypeScript declaration files (if generated in a separate build step and not intended for source control)
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# npm package files
+.npm/
+
+# tsx specific (if applicable)
+.tsx_cache/ # If tsx creates a cache directory
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Test coverage
+coverage/

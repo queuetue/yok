@@ -1,0 +1,56 @@
+{
+  "name": "yok",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "EvoDevo Runtime Monitor - React/Ink components for terminal and web",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "yok": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ink": "^6.3.1",
+    "react": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.1",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "evodevo",
+    "monitoring",
+    "react",
+    "ink",
+    "terminal"
+  ],
+  "author": "EvoDevo Project",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/queuetue/yok.git"
+  },
+  "homepage": "https://github.com/queuetue/yok#readme",
+  "bugs": {
+    "url": "https://github.com/queuetue/yok/issues"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
